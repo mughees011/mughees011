@@ -1,17 +1,25 @@
-<img src="./assets/karachi.svg" width="100%" alt="Mughees Siddiqui, AI and full-stack developer in Karachi, Pakistan">
+<img src="./assets/cover.gif" width="100%" alt="Mughees Siddiqui · AI & Full-Stack Developer · Karachi, Pakistan">
 
-Hey, I’m Mughees. I study AI at Air University in Karachi. I got into programming through freelance design work. I started out making logos and editing videos, then moved on to building websites for clients.
+I’m Mughees, an AI student at Air University in Karachi. I started out designing logos and editing videos for clients. These days I spend most of my time writing **Python** and **TypeScript**.
 
-Most of my time these days goes into [Learnex](https://learnex.cc), a study app I’m building on my own. You can upload a lecture deck, ask a question and jump back to the slide the answer came from.
+I’m looking for a **paid internship in AI or full-stack development**. [Email me](mailto:mugheessiddiqui202@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/m-mughees-siddiqui/).
 
-One of the stranger bugs I ran into was a page that looked fine in my browser but showed up blank to search engines. I fixed it by generating the HTML at build time.
+## Selected work
 
-### What you’ll find here
+<p align="center">
+  <a href="https://learnex.cc"><img src="./assets/learnex.gif" width="49%" alt="Learnex — Try the AI study platform"></a>
+  <a href="https://github.com/mughees011/zaire-app"><img src="./assets/zaire.gif" width="49%" alt="ZAIRE — Windows assistant"></a>
+  <br>
+  <a href="https://github.com/mughees011/ANVIL"><img src="./assets/anvil.gif" width="49%" alt="Anvil — Open-source Python agent framework"></a>
+  <a href="https://github.com/mughees011/noxr-frontend"><img src="./assets/noxr.gif" width="49%" alt="NOXR — Next.js storefront"></a>
+</p>
 
-- **[ZAIRE](https://github.com/mughees011/zaire-app)** is a Windows assistant I’m building. You can talk to it, pick up an earlier conversation or ask it to generate a software project. Here’s [the backend](https://github.com/mughees011/zaire-backend).
-- **[Anvil](https://github.com/mughees011/ANVIL)** started as the part of ZAIRE that decides which tools to use and in what order. I pulled it out into a Python library and built a dashboard so I could see where a run went wrong. The [examples](https://github.com/mughees011/ANVIL/tree/main/examples) are a good place to start.
-- **[NOXR](https://github.com/mughees011/noxr-frontend)** brought me back to design. I worked on everything from the typography for a menswear brand to the [API behind the store](https://github.com/mughees011/noxr-backend).
+**[Learnex](https://learnex.cc)** is the study app I’m building on my own. Upload your lecture slides, ask a question and jump back to the slide the answer came from. I built it with React, Node.js and Supabase.
 
-I mostly write **Python** and **TypeScript**, with **React** and **Node.js** for the web.
+**[ZAIRE](https://github.com/mughees011/zaire-app)** is a Windows assistant you can talk to. Its [backend](https://github.com/mughees011/zaire-backend) keeps track of earlier conversations so you can pick up where you left off.
 
-I’m looking for a **paid internship in AI or full-stack development**. You can [email me](mailto:mugheessiddiqui202@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/m-mughees-siddiqui/).
+**[Anvil](https://github.com/mughees011/ANVIL)** started inside ZAIRE. I pulled the code that plans tasks and calls tools into a Python library, then built a dashboard to see where a run went wrong. [Try an example](https://github.com/mughees011/ANVIL/tree/main/examples).
+
+**[NOXR](https://github.com/mughees011/noxr-frontend)** gave me a chance to do design work again. I picked the type and colors for a menswear brand, built the storefront in Next.js and wrote the [Express API](https://github.com/mughees011/noxr-backend).
+
+<a href="mailto:mugheessiddiqui202@gmail.com"><img src="./assets/contact.png" width="100%" alt="Get in touch — mugheessiddiqui202@gmail.com"></a>
