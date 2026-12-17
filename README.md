@@ -1,46 +1,17 @@
-<img src="./assets/header.svg" width="100%" alt="Mughees Siddiqui · AI and Full-Stack Developer · Karachi, Pakistan · Open to internships">
+<img src="./assets/karachi.svg" width="100%" alt="Mughees Siddiqui, AI and full-stack developer in Karachi, Pakistan">
 
-I study **Artificial Intelligence at Air University** and build tools for students and developers. I’m looking for a **paid internship in AI or full-stack engineering**.
+Hey, I’m Mughees. I study AI at Air University in Karachi. I got into programming through freelance design work. I started out making logos and editing videos, then moved on to building websites for clients.
 
-[LinkedIn](https://www.linkedin.com/in/m-mughees-siddiqui/) · [Email me](mailto:mugheessiddiqui202@gmail.com) · [Try Learnex](https://learnex.cc)
+Most of my time these days goes into [Learnex](https://learnex.cc), a study app I’m building on my own. You can upload a lecture deck, ask a question and jump back to the slide the answer came from.
 
-## Selected work
+One of the stranger bugs I ran into was a page that looked fine in my browser but showed up blank to search engines. I fixed it by generating the HTML at build time.
 
-<p align="center">
-  <a href="https://learnex.cc"><img src="./assets/learnex.svg" width="32%" alt="Learnex — AI study platform"></a>
-  <a href="https://github.com/mughees011/zaire-app"><img src="./assets/zaire.svg" width="32%" alt="ZAIRE — Windows assistant"></a>
-  <a href="https://github.com/mughees011/ANVIL"><img src="./assets/anvil.svg" width="32%" alt="Anvil — Python agent framework"></a>
-</p>
+### What you’ll find here
 
-**[Learnex](https://learnex.cc)** · I built a tutor that links answers back to the student’s own lecture notes. The same material becomes quizzes, flashcards and narrated lessons. When video traffic exceeded my hosting limit, I moved lesson delivery to Amazon S3.
+- **[ZAIRE](https://github.com/mughees011/zaire-app)** is a Windows assistant I’m building. You can talk to it, pick up an earlier conversation or ask it to generate a software project. Here’s [the backend](https://github.com/mughees011/zaire-backend).
+- **[Anvil](https://github.com/mughees011/ANVIL)** started as the part of ZAIRE that decides which tools to use and in what order. I pulled it out into a Python library and built a dashboard so I could see where a run went wrong. The [examples](https://github.com/mughees011/ANVIL/tree/main/examples) are a good place to start.
+- **[NOXR](https://github.com/mughees011/noxr-frontend)** brought me back to design. I worked on everything from the typography for a menswear brand to the [API behind the store](https://github.com/mughees011/noxr-backend).
 
-**[ZAIRE](https://github.com/mughees011/zaire-app)** · A voice-activated Windows assistant that remembers conversations. Its Engineer Mode generates software projects from written instructions. [Explore the backend →](https://github.com/mughees011/zaire-backend)
+I mostly write **Python** and **TypeScript**, with **React** and **Node.js** for the web.
 
-**[Anvil](https://github.com/mughees011/ANVIL)** · I turned ZAIRE’s planning and tool-calling code into an open-source Python framework. A dashboard traces each run so developers can see which step failed. [Try an example →](https://github.com/mughees011/ANVIL/tree/main/examples)
-
-## Tools I build with
-
-<p>
-  <a href="https://github.com/mughees011/ANVIL"><img src="./assets/python.svg" height="34" alt="Python"></a>
-  <a href="https://github.com/mughees011/noxr-frontend"><img src="./assets/typescript.svg" height="34" alt="TypeScript"></a>
-  <a href="https://github.com/mughees011/zaire-app"><img src="./assets/react.svg" height="34" alt="React"></a>
-  <a href="https://github.com/mughees011/noxr-frontend"><img src="./assets/nextjs.svg" height="34" alt="Next.js"></a>
-  <a href="https://github.com/mughees011/zaire-backend"><img src="./assets/nodejs.svg" height="34" alt="Node.js"></a>
-</p>
-
-<p>
-  <a href="https://github.com/mughees011/ANVIL"><img src="./assets/fastapi.svg" height="34" alt="FastAPI"></a>
-  <a href="https://github.com/mughees011/ANVIL"><img src="./assets/chromadb.svg" height="34" alt="ChromaDB"></a>
-  <a href="https://github.com/mughees011/noxr-backend"><img src="./assets/mongodb.svg" height="34" alt="MongoDB"></a>
-  <a href="https://learnex.cc"><img src="./assets/supabase.svg" height="34" alt="Supabase"></a>
-  <a href="https://learnex.cc"><img src="./assets/awss3.svg" height="34" alt="AWS S3"></a>
-</p>
-
-## More experiments
-
-- **NOXR** · From brand identity to a [Next.js storefront](https://github.com/mughees011/noxr-frontend) and [Express API](https://github.com/mughees011/noxr-backend) for menswear and watches.
-- **[DEADMAN.SYS](https://github.com/mughees011/DEADMAN.SYS)** · How do autonomous agents make decisions on a limited budget and pass lessons to the next run?
-
----
-
-**Working on AI agents or education software?** [Let’s talk.](mailto:mugheessiddiqui202@gmail.com)
+I’m looking for a **paid internship in AI or full-stack development**. You can [email me](mailto:mugheessiddiqui202@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/m-mughees-siddiqui/).
